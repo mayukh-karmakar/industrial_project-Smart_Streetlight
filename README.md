@@ -5,7 +5,7 @@
 ✨ Key Features Prediction Model: Utilizes a scikit-learn Pipeline featuring a ColumnTransformer for robust preprocessing of mixed data types (categorical and numerical).
 
 Data Types Handled:
-test
+
 
 Categorical Features: Time, Weather, Battery, Motion, and Traffic are handled using OneHotEncoder.
 
